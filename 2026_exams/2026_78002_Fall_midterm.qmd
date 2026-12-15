@@ -1,0 +1,173 @@
+---
+title: "2026 78002 Fall midterm"
+subtitle: "29 points"
+author: "J. Stephen Gosnell and Michael Tessler"
+bibliography: ref_2026_78002_Fall_midterm.bib
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-float: true
+    toc-depth: 6
+    code-fold: false
+date: 'last-modified'
+date-format: '[This version:] YYYY-MM-DDTHH:mm:ssZ'
+editor:
+  visual:
+    wrap: 72
+  source:
+    wrap: 72
+---
+
+## Instructions! Read this first.
+
+The exam is open note, open course website, open class-related code
+repositories (mine and those you produced in class). However, you may
+not get external help ( from other students, AI, directed internet
+searches, etc.). You are expected to be able to explain and expand on
+any code or functions used on the exam. Please update the statement
+below to acknowledge these instructions (and that you can use git).
+
+I, INSERT YOUR NAME HERE, promise to not seek external help on the exam.
+I understand any academic issues will result in a D or F on the exam or
+in the class and be reported to the appropriate Graduate Center offices,
+
+The exam should be committed and pushed to github by Friday, 10/23/2026,
+at 11:30 AM. You can also commit and push along the way, but please mark
+your final commit (when you are finished) with the comment **Finished -
+ready to grade!.** **There will be a 10 pt penalty for every five
+minutes the exam is late**.
+
+For all questions, the statement is based on what you might hear from a
+colleague (e.g., "How do I analyze this?"). This is like when you get a
+call to review a paper. Please answer questions succinctly but with
+necessary details on all required steps/concerns you might need to
+consider.
+
+While the exam is based on a realistic scenario (with citations), some
+data and scenarios are fictional and contrived for the exam (i.e., don't
+quote all this as fact!).
+
+Good luck!
+
+## Background
+
+Living in urban environments can have profound effects on individuals
+and populations [@harris2017]. To explore this, a group of scientists
+decided to follow-up on Klem's earlier work on birdstrikes [-@klem1989].
+Purple finches (@fig-purple), one of Klem's focal species, are typically
+migratory, but some populations in the the northeast, including urban
+areas, are resident (@fig-map). Populations in urban areas may be under
+different stressors, including increased incidence of window collisions.
+
+[![Purple finch (Carpodacus purpureus), by Cephas, CC BY-SA 3.0
+\<https://creativecommons.org/licenses/by-sa/3.0\>, via Wikimedia
+Commons](Carpodacus_purpureus_CT3.jpg){#fig-purple
+fig-alt="Purple Finch (Carpodacus purpureus) male, Cap Tourmente National Wildlife Area, Quebec, Canada."}](https://commons.wikimedia.org/wiki/File:Carpodacus_purpureus_CT3.jpg)
+
+[![Distribution of Carpodacus purpureus, by Nk, CC BY-SA 3.0
+\<https://creativecommons.org/licenses/by-sa/3.0\>, via Wikimedia
+Commons](Carpodacus_purpureus_map.svg.webp){#fig-map
+fig-alt="Map showing breeding populations of purple finches are found  in southern Canada, non-breeding in the western United States, and resident populations in the northeast United States."}](https://commons.wikimedia.org/wiki/File:Carpodacus_purpureus_map.svg)
+
+## 1
+
+Klem's original work focused on the split between young (\<1 year of
+age) and old birds hitting windows. Although 3:1 is common in rural
+areas, for urban populations the split between young and old birds is
+often lessened due size-specific predation (larger rodent populations,
+subsidized by human food, eat more eggs and young). A recent sample in
+New York indicated a 3:2 ratio. The same year, the NYC Bird Alliance's
+Project Safe Flight collected and measured birds involved in window
+strikes in the city. Out of 1740 sampled birds, 1012 were young.
+
+Is there evidence that age impacts bird strikes for New York
+populations?
+
+Make sure you include (6 points)
+
+-   null hypothesis (1 point)
+
+-   alternative hypothesis (1 point)
+
+-   explanation for test you will use (1.5 point)
+
+-   results from statistical test (1 point)
+
+-   clear explanation of how results relate to your stated hypotheses
+    (1.5 point)
+
+## 2
+
+Along with the distribution of birds, urban populations may differ in
+weight gain. Young birds in rural populations typically weigh 7 g (large
+sample average from museum specimens). A sample of young birds in New
+York were weighed.
+
+Data is available in the file "young_birds_weight.csv".Is there evidence
+that young birds in New York differ in weight from rural populations?
+
+Make sure you include (6 points)
+
+-   null hypothesis (1 point)
+
+-   alternative hypothesis (1 point)
+
+-   explanation for test you will use (1.5 point)
+
+-   results from statistical test (1 point)
+
+-   clear explanation of how results relate to your stated hypotheses
+    (1.5 point)
+
+## 3
+
+Plot the data from question 2 (5 pts)
+
+## 4
+
+In a follow-up study in Boston, the researchers re-classified sampled
+natural populations of birds as young (\<1 year of age), juvenile
+(between 1 and 2 years of age), and mature (\>2 years of age). Long-term
+averages from rural populations were calculated using museum specimens,
+with results showing a 12:4:2 distribution among the groups. Data from
+Boston is shown below
+
+| Young | Juvenile | Mature |
+|-------|----------|--------|
+| 562   | 177      | 65     |
+
+Is there evidence that the age distribution of Boston birds are
+different from rural populations?
+
+Make sure you include (6 points)
+
+-   null hypothesis (1 point)
+
+-   alternative hypothesis (1 point)
+
+-   explanation for test you will use (1.5 point)
+
+-   results from statistical test (1 point)
+
+-   clear explanation of how results relate to your stated hypotheses
+    (1.5 point)
+
+## 5
+
+Samples were subsequently collected or reclassified in New York and
+Portland (Maine). Is there evidence the populations differ in age
+distribution?
+
+|          | Young | Juvenile | Mature |
+|----------|-------|----------|--------|
+| Boston   | 562   | 177      | 65     |
+| New York | 763   | 251      | 93     |
+| Portland | 262   | 197      | 203    |
+
+-   null hypothesis (1 point)
+-   alternative hypothesis (1 point)
+-   explanation for test you will use (1.5 point)
+-   results from statistical test (1 point)
+-   clear explanation of how results relate to your stated hypotheses
+    (1.5 point)

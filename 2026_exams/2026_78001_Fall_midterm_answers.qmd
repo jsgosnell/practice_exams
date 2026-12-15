@@ -1,0 +1,186 @@
+---
+title: "2026 78001 Fall Midterm Answers"
+subtitle: "34 points"
+author: "J. Stephen Gosnell and Michael Tessler"
+bibliography: ref_2026_78002_Fall_midterm.bib
+engine: knitr
+format:
+  html:
+    toc: true
+    toc-float: true
+    toc-depth: 2
+    number-sections: true
+    code-folding: hide
+    theme: readable
+    embed-resources: true
+  docx:
+    toc: false
+    number-sections: false
+    highlight-style: github
+date: 'last-modified'
+date-format: '[This version:] YYYY-MM-DDTHH:mm:ssZ'
+editor:
+  visual:
+    wrap: 72
+  source:
+    wrap: 72
+---
+
+## Instructions! Read this first.
+
+The exam is open note, open course website, open class-related code
+repositories (mine and those you produced in class). However, you may
+not get external help ( from other students, AI, directed internet
+searches, etc.). You are expected to be able to explain and expand on
+any answers you give on the exam. Please update the statement below to
+acknowledge these instructions.
+
+I, INSERT YOUR NAME HERE, promise to not seek external help on the exam.
+I understand any academic issues will result in a D or F on the exam or
+in the class and be reported to the appropriate Graduate Center offices,
+
+The exam should be completed by Monday, 10/19/2026, at 11:30 AM. **There
+will be a 10 pt penalty for every five minutes the exam is late**.
+
+For all questions, the statement is based on what you might hear from a
+colleague (e.g., "How do I analyze this?") or need to assess during a
+review. You are not expected to actually analyze the data! Please answer
+questions succinctly but with necessary details on all required
+steps/concerns you might need to consider.
+
+While the exam is based on a realistic scenario (with citations), some
+data and scenarios are fictional and contrived for the exam (i.e., don't
+quote all this as fact!).
+
+Good luck!
+
+## Background
+
+Living in urban environments can have profound effects on individuals
+and populations [@harris2017]. To explore this, a group of scientists
+decided to follow up on Klem's earlier work on birdstrikes [-@klem1989].
+Purple finches (@fig-purple), one of Klem's focal species, are typically
+migratory, but some populations in the the northeast, including in urban
+areas, are resident (@fig-map). Populations in urban areas may be under
+different stressors, including increased incidence of window collisions.
+
+[![Purple finch (Haemorhous (Carpodacus) purpureus), by Cephas, CC BY-SA
+3.0 \<https://creativecommons.org/licenses/by-sa/3.0\>, via Wikimedia
+Commons](Carpodacus_purpureus_CT3.jpg){#fig-purple
+fig-alt="Purple Finch (Carpodacus purpureus) male, Cap Tourmente National Wildlife Area, Quebec, Canada."}](https://commons.wikimedia.org/wiki/File:Carpodacus_purpureus_CT3.jpg)
+
+[![Distribution of Haemorhous (Carpodacus) purpureus, by Nk, CC BY-SA
+3.0 \<https://creativecommons.org/licenses/by-sa/3.0\>, via Wikimedia
+Commons](Carpodacus_purpureus_map.svg.webp){#fig-map
+fig-alt="Map showing breeding populations of purple finches are found  in southern Canada, non-breeding in the western United States, and resident populations in the northeast United States."}](https://commons.wikimedia.org/wiki/File:Carpodacus_purpureus_map.svg)
+
+## 1
+
+Klem's original work focused on the split between young (\<1 year of
+age) and old birds hitting windows. Although 3:1 is common in rural
+areas, for urban populations the split between young and old birds is
+often lessened due size-specific predation (larger rodent populations,
+subsidized by human food, eat more eggs and young). A recent sample in
+New York indicated a 3:2 (or 1.5) ratio. The same year, the NYC Bird
+Alliance's Project Safe Flight collected and measured birds involved in
+window strikes in the city. The group asks you to help analyze the data.
+Out of 1740 sampled birds, 1012 were young. The group's first pass is to
+note that data produces a ratio of `{r} round(1012/(1740-1012), 2)`,
+young to old birds hitting the window, which is not the expected value.
+
+Is this sufficient analysis (and what is the question)? Why or why not?
+Make sure you explain clearly what needs to be analyzed and how (5 pts).
+
+Should/could mention
+
+-   random sample makes simple comparison inappropriate -.25
+
+-   binomial test is best option
+
+    -   -.5 for $\chi^2$ test
+
+## 2
+
+Along with the distribution of birds, urban populations may differ in
+weight gain. Young birds in rural populations typically weigh 7 g (large
+sample average from museum specimens). A sample of 28 young birds in New
+York were weighed.
+
+How would you analyze the data? What questions might you want to ask to
+help inform your decision(5 pts)?
+
+-   t -test is best option
+
+## 3
+
+The researchers note earlier papers use both a p-value and confidence
+interval in their results. They are confused about what these mean. Can
+you explain using their weight data as an example(4 pts).?
+
+-.2 for confusion
+
+## 4
+
+Describe 3 ways you could plot the data from question 2. Give pros and
+cons of each (6 pts).
+
+## 5
+
+In a follow-up study in Boston, the researchers re-classified sampled
+natural populations of birds as young (\<1 year of age), juvenile
+(between 1 and 2 years of age), and mature (\>2 years of age) based on
+feather coloration and wear. Long-term averages from rural populations
+were calculated, again using museum specimens, with results showing a
+12:4:2 distribution among the groups. Data from Boston is shown below
+
+| Young | Juvenile | Mature |
+|-------|----------|--------|
+| 562   | 177      | 65     |
+
+How would you analyze the data(5 pts)?
+
+-1.5 for t test
+
+[note specific assumptions. ]{style=".mark"}no points off
+
+given 3 numbers, if one is wrong, at least another is. there isn't a
+test to compare which ones really.
+
+you might be able to do this, but it would probably need to be by using
+a binomial (this vs not this) and I've never seen it done
+
+## 6
+
+Samples were subsequently collected or reclassified in New York and
+Portland (Maine). How would you recommend assessing if the populations
+differ in age distribution?
+
+|          | Young | Juvenile | Mature |
+|----------|-------|----------|--------|
+| Boston   | 562   | 177      | 65     |
+| New York | 763   | 251      | 93     |
+| Portland | 262   | 197      | 203    |
+
+Make sure you explain any important concepts that should be considered
+(5 pts).
+
+-.25 for not noting post hoc issues with family wise error rate
+
+-.5 for not specifying test type
+
+-.5 for not doing post hoc
+
+## 7
+
+The National Audubon Society wants to follow up on this work. Given
+funding constraints, they would like to use community science efforts to
+document age distributions. Since age (young, juvenile, mature) can be
+estimated based on feather coloration, they plan to use photographs from
+iNaturalist (like these
+<https://www.inaturalist.org/observations?taxon_id=199841>) to estimate
+age distribution across the range.
+
+Do you think this is a valid sampling method? What concerns do you have,
+and how might you address them if possible(4 pts)?
+
+## References
